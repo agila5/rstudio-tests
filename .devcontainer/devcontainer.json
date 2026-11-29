@@ -1,7 +1,9 @@
 {
-    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "image": "mcr.microsoft.com/devcontainers/base:noble",
     "features": {
-        "ghcr.io/rocker-org/devcontainer-features/rstudio-server": {}
+        "ghcr.io/rocker-org/devcontainer-features/rstudio-server:0": {
+            "version": "2024.04"
+        }
     },
     "postAttachCommand": {
         "rstudio-start": "rserver"
